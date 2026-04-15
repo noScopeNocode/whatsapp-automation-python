@@ -1,6 +1,6 @@
 whatsapp-automation/
 │
-├── main.py
+├── WhatsApp Automation.py
 ├── numbers.xlsx
 ├── requirements.txt
 ├── README.md
